@@ -54,7 +54,7 @@ ORF-Finder/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/ORF-Finder.git
+git clone https://github.com/001pa/ORF-Finder.git
 cd ORF-Finder
 ```
 
@@ -68,57 +68,6 @@ python orf_finder.py
 
 ---
 
-## Example
-
-### Manual Input
-
-```
-1. Read DNA from FASTA file
-2. Enter DNA manually
-
-Choose option (1/2): 2
-
-Enter DNA sequence:
-TTTATGAAACCCTAGGGGCCCTTACAT
-
-Minimum ORF length (bp):
-9
-```
-
-### Output
-
-```
-Found 1 ORF(s)
-
-ORF 1
------------------------------------
-Start   : 3
-Stop    : 14
-Length  : 12 bp
-Strand  : +
-Sequence: ATGAAACCCTAG
-```
-
----
-
-## Using a FASTA File
-
-Example FASTA file:
-
-```text
->Example Sequence
-ATGAAACCCTAGGCTAACCCATGAAAAATGA
-```
-
-Run the program and choose:
-
-```
-1. Read DNA from FASTA file
-```
-
-Then enter the filename.
-
----
 
 ## Biological Concepts
 
@@ -147,43 +96,11 @@ This project demonstrates several important bioinformatics concepts:
 
 ---
 
-## Future Improvements
-
-- Translate ORFs into protein sequences
-- Export results to CSV
-- Sort ORFs by genomic position
-- Display reading frame (+1, +2, +3, -1, -2, -3)
-- Find the longest ORF
-- Support ambiguous DNA bases (N, R, Y, etc.)
-- Add unit tests
-- Create a graphical interface
-
----
-
-## Learning Objectives
-
-This project was built to practice:
-
-- Python programming
-- Algorithm design
-- Bioinformatics fundamentals
-- Modular programming
-- Genome sequence analysis
-
----
-
 ## Author
 
-**Your Name**
+**Parth Hadiya**
 
 Bioinformatics & AI Engineering Student
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/001pa/ORF-Finder
 
----
-
-## License
-
-This project is licensed under the MIT License.
-
-Feel free to use, modify, and improve this project.
